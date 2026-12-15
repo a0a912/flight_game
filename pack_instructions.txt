@@ -1,0 +1,13 @@
+python3 pack_flight_url.py test_flight_game.html
+
+
+Or specify an output filename:
+python3 pack_flight_url.py test_flight_game.html game_url.txt
+
+
+If you're using X11 with xclip, you could then run:
+xclip -selection clipboard < game_url.txt
+
+
+Or on Wayland with wl-copy:
+wl-copy < game_url.txt
